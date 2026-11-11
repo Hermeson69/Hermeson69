@@ -41,8 +41,12 @@
  
  
 **Certifications:**
+
+
  
 <img src="/images/aws-academy-graduate-cloud-foundations-training-bad.png" width="100" alt="AWS Academy — Cloud Foundations"/>
+<img src="/images/image.png" width="100" alt="AWS Cloud Quest: Cloud Practitioner "/>
+<!-- <img src="/images/image copy.png" width="100" alt="Swift developer "/> -->
 
 
 <div align="center">
